@@ -1,0 +1,23 @@
+# Heavy reference/archive folders (kept local only)
+02_Tai_lieu_Chinh/
+03_Tai_lieu_Tham_khao/
+99_Archive/
+
+# Microsoft Office temporary lock files
+~$*
+*.tmp
+*.bak
+
+# MATLAB / Simulink cache & autosave files
+slprj/
+*.slxc
+*.autosave
+*.asv
+
+# PSIM simulation output waveform files
+*.smv
+
+# OS generated metadata
+Thumbs.db
+desktop.ini
+.DS_Store
